@@ -228,7 +228,7 @@ One line returns, for segment 50. Nothing exists for segments 10 to 40, which is
 | Outbound filtering for smart devices | Planned |
 | Managed switch replacement | Planned. Unblocks port security |
 | Redundant firewall pair | Under consideration |
-| CCNA exam | Scheduled, October 2026 |
+| CCNA exam | Scheduled, February 2027 (v2.0) |
 
 </details>
 
