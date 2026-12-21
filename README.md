@@ -226,6 +226,9 @@ One line returns, for segment 50. Nothing exists for segments 10 to 40, which is
 | Configuration drift detection | Next. A restore has reverted security settings twice |
 | Threat rules on internal segments | Detection-only first |
 | Outbound filtering for smart devices | Planned |
+| IoT Wi-Fi network on segment 20 | Planned |
+| Automated config backup (Ansible) | Planned |
+| Cloud backup and SSO (Terraform, MFA) | Planned |
 | Managed switch replacement | Planned. Unblocks port security |
 | Redundant firewall pair | Under consideration |
 | CCNA exam | Scheduled, February 2027 (v2.0) |
