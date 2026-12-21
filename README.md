@@ -153,7 +153,7 @@ One line returns, for segment 50. Nothing exists for segments 10 to 40, which is
 | VPN | Mullvad WireGuard, 2 tunnels, automatic failover |
 | Monitoring | Suricata IDS, pfBlockerNG DNS filtering |
 | Remote access | Tailscale, scoped to one segment |
-| Applications | Mac Mini M4, Docker |
+| Applications | Mac Mini M4 (Docker planned) |
 | Practice lab | Cisco Catalyst 3560 + 1941, isolated |
 | Cost | $3,999+ once, ~$199/year |
 
