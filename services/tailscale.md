@@ -8,8 +8,8 @@ Remote access layer for the lab. Subnet router on pfSense, restrictive ACLs scop
 
 | Role | Machine | OS | Purpose |
 |---|---|---|---|
-| Subnet router | `mother` | FreeBSD 15.0 (pfSense 2.8.1) | Advertises and routes the approved subnet |
-| Client | `win-dec-2025` | Windows 11 25H2 | Primary remote-access device |
+| Subnet router | `pfsense` | FreeBSD 15.0 (pfSense 2.8.1) | Advertises and routes the approved subnet |
+| Client | `admin-pc` | Windows | Primary remote-access device |
 
 ---
 
@@ -66,14 +66,14 @@ Configured at `https://login.tailscale.com/admin/acls/file`.
 
 | Machine | Tag | Notes |
 |---|---|---|
-| `win-dec-2025` | `tag:home` | Primary remote device, gets full VLAN 10 reach |
-| `mother` | (none) | Subnet router; no client traffic originates from it |
+| `admin-pc` | `tag:home` | Primary remote device, gets full VLAN 10 reach |
+| `pfsense` | (none) | Subnet router; no client traffic originates from it |
 
 ---
 
 ## Verification
 
-Tested 2026-04-25 from `win-dec-2025` over phone-hotspot (off-LAN) with Tailscale enabled.
+Tested 2026-04-25 from `admin-pc` over phone-hotspot (off-LAN) with Tailscale enabled.
 
 | Target | Expected | Result |
 |---|---|---|
@@ -85,7 +85,7 @@ Tested 2026-04-25 from `win-dec-2025` over phone-hotspot (off-LAN) with Tailscal
 
 ## Operational Notes
 
-- **Key expiry on `win-dec-2025`:** disabled (single-user lab, primary device).
+- **Key expiry on `admin-pc`:** disabled (single-user lab, primary device).
 - **Recovery path:** `autogroup:admin` is in the ACL src list so an untagged device logged in as the admin user still reaches `10.10.10.0/24`. Removes the lock-out risk if the tag is dropped.
 - **Adding a new device:** apply `tag:home` from the admin console after the device joins the tailnet. Without the tag the device is admin-user-only via `autogroup:admin` and still works for the same destination set.
 - **Adding a tighter access tier:** introduce `tag:admin` with a stricter destination set rather than relaxing `tag:home`. Keep the default-deny posture.

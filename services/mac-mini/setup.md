@@ -64,10 +64,10 @@ First-time macOS configuration for 24/7 server role. Done once after unboxing or
 ## Naming and identity
 
 **System Settings > General > About:**
-- Name: `mac-mini-home` (suggested) - this is the hostname seen on the network
+- Name: `mac-mini` (suggested) - this is the hostname seen on the network
 
 **System Settings > General > Sharing > Local hostname (under Advanced):**
-- Confirm it matches the device name. Should resolve as `mac-mini-home.local` via Bonjour from other devices on the same subnet.
+- Confirm it matches the device name. Should resolve as `mac-mini.local` via Bonjour from other devices on the same subnet.
 
 ## Verification
 

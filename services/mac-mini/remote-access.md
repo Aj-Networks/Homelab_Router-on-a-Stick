@@ -48,7 +48,7 @@ If you prefer a GUI client:
 - Host Name: the Mac IP
 - Port: 22
 - Connection type: SSH
-- Save the session as `mac-mini-home` for one-click future use
+- Save the session as `mac-mini` for one-click future use
 
 ## VNC from Windows (full desktop)
 

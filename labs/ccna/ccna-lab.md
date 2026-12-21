@@ -49,7 +49,7 @@ One console cable, moved between SW1 and R1 as needed.
 
 | Device | Management IP | Mask | Default gateway |
 |---|---|---|---|
-| pfSense (mother) | 10.10.40.1 | /24 | n/a |
+| pfSense | 10.10.40.1 | /24 | n/a |
 | SW1 (3560) | **10.10.40.2** | /24 | 10.10.40.1 |
 | R1 (1900) | **10.10.40.3** | /24 | 10.10.40.1 |
 | pfSense DHCP pool | 10.10.40.10-10.10.40.254 | /24 | 10.10.40.1 |

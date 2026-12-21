@@ -18,7 +18,7 @@ Apple Silicon home server running 24/7 as the lab's Docker host, remote-manageab
 | VLAN | 10 Trusted (locked: dedicated GS308E port 4 = MAC-MINI) |
 | MAC address | `xx:xx:xx:xx:xx:xx` (in password manager / pfSense reservation, not in this repo) |
 | IP | `10.10.10.250` (DHCP reservation in pfSense, VLAN10_USERS tab) |
-| Hostname | `mac-mini-home` |
+| Hostname | `mac-mini` |
 
 Reservation lives in **pfSense > Services > DHCP Server > VLAN10_USERS > Static Mappings**.
 
